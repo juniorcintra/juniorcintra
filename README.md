@@ -7,7 +7,8 @@ I build software that takes manual work off people's plates and shows how the bu
 **6+ years** shipping with TypeScript (React/Next.js, Node/NestJS) and Java (Quarkus) · **Fluent in English**, experienced with US-based teams · **Open to remote and international roles**
  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sergio-cintra-developer/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:junior.cintra.developer@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:junior.cintra.developer@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5524992088631)
 [![YouTube](https://img.shields.io/badge/DevFast-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCy9DdDXjlk_YLKG_r3ViXOg)
  
 ---
@@ -101,15 +102,6 @@ Full details on [LinkedIn](https://www.linkedin.com/in/sergio-cintra-developer/)
  
 ![Stats](./profile-summary-card-output/github_dark/3-stats.svg)
 ![Most commit language](./profile-summary-card-output/github_dark/2-most-commit-language.svg)
- 
----
- 
-## 📫 Let's talk
- 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sergio-cintra-developer/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:junior.cintra.developer@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5524992088631)
-[![YouTube](https://img.shields.io/badge/DevFast-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCy9DdDXjlk_YLKG_r3ViXOg)
  
 *Technology only creates value when it solves real problems. That's what I build for.*
  
