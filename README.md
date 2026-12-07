@@ -41,7 +41,7 @@ Product review platform with an LLM agent that summarizes up to 200 reviews.
 `Next.js` `Mastra.ai` `OpenAI` `tRPC` `Zod` `Supabase`
  
 ### VT3 Drive · VT3 Tech, in production
-SaaS platform for vehicle dealerships, currently serving **[A2 Automóveis](https://www.a2automoveis.com.br/)** and **Gui Motos**, and built to onboard more dealerships as it grows.
+SaaS platform for vehicle dealerships, currently serving **[A2 Automóveis](https://www.a2automoveis.com.br/)** and **[Gui Motos](https://www.guimotosmultimarcas.com.br/)**, and built to onboard more dealerships as it grows.
 - Public catalog with filters and reservations, plus a customer area
 - Admin with KPI dashboard, leads, inventory and photo upload
 - Scheduled job that expires reservations automatically
